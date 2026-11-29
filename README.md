@@ -63,11 +63,22 @@ To keep the code organized and reusable, the software is split into three layers
 ## Project Structure
 
 ```text
-├── STD_TYPES.h & BIT_MATH.h    # Standard data types and bit helpers
-├── MRCC_*                      # MCAL: System clock and peripheral clock control
-├── MGPIO_*                     # MCAL: Digital I/O pin configuration and control
-├── MEXTI_* & MNVIC_*           # MCAL: External button interrupts and priority control
-├── STK_*                       # MCAL: SysTick hardware timer
-├── LMRX_*                      # HAL: 8x8 LED Matrix display interface and driver
-└── main.h & main.c             # APP: Snake data models, game operations, and main loop
+├── Inc/                         # Header files (.h)
+│   ├── STD_TYPES.h & BIT_MATH.h # Standard data types and bit helpers
+│   ├── MRCC_*.h                 # MCAL: System and peripheral clock interfaces
+│   ├── MGPIO_*.h                # MCAL: Digital I/O interfaces
+│   ├── MEXTI_*.h & MNVIC_*.h    # MCAL: External interrupt and NVIC interfaces
+│   ├── STK_*.h                  # MCAL: SysTick timer interface
+│   ├── LMRX_interface.h         # HAL: 8x8 LED Matrix interface
+│   └── main.h                   # APP: Snake data models and function prototypes
+├── Src/                         # Source files (.c)
+│   ├── MRCC_program.c           # MCAL: Clock driver implementation
+│   ├── MGPIO_program.c          # MCAL: GPIO driver implementation
+│   ├── MEXTI_program.c          # MCAL: EXTI driver implementation
+│   ├── MNVIC_program.c          # MCAL: NVIC driver implementation
+│   ├── STK_program.c            # MCAL: SysTick driver implementation
+│   ├── LMRX_program.c           # HAL: 8x8 LED Matrix driver implementation
+│   └── main.c                   # APP: Snake game logic and main loop
+├── Startup/                     # MCU startup code
+└── STM32F401CCUX_FLASH.ld       # Linker script for STM32F401CCU6
 ```
