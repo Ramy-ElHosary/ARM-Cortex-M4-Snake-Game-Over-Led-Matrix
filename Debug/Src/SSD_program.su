@@ -1,0 +1,7 @@
+../Src/SSD_program.c:12:6:SSD_voidInit	8	static
+../Src/SSD_program.c:22:6:SSD1_voidDisplayNum	16	static
+../Src/SSD_program.c:34:6:SSD2_voidDisplayNum	16	static
+../Src/SSD_program.c:46:6:SSD1_voidStop	8	static
+../Src/SSD_program.c:58:6:SSD2_voidStop	8	static
+../Src/SSD_program.c:70:13:SSD1_voidPinsInit	8	static
+../Src/SSD_program.c:80:13:SSD2_voidPinsInit	8	static

@@ -1,0 +1,13 @@
+../Src/main.c:23:5:main	4
+../Src/main.c:53:6:App_voidSystemInit	1
+../Src/main.c:99:6:App_voidUpdateShapeValues	2
+../Src/main.c:113:13:Priavte_voidResetShapeDataValues	2
+../Src/main.c:119:6:App_voidDisplayShapeLedMatrixWithDelay	2
+../Src/main.c:129:6:App_voidUpdateNewHeadPosition	9
+../Src/main.c:161:6:App_voidUpdateSnakePointsPositions	2
+../Src/main.c:169:4:App_u8CheckIfSnakeAteFeed	3
+../Src/main.c:183:6:App_voidAddTail	1
+../Src/main.c:188:4:App_u8CheckSnakeInteraction	4
+../Src/main.c:202:6:App_voidGenerateFeed	5
+../Src/main.c:221:6:App_voidUpRightSwitch	5
+../Src/main.c:239:6:App_voidDownLeftSwitch	5

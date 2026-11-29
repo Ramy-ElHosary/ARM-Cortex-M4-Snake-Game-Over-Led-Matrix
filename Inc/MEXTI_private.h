@@ -1,0 +1,8 @@
+#ifndef MEXTI_PRIVATE_H
+#define MEXTI_PRIVATE_H
+
+#define MAX_ENUM_VALUE_EXTI_LINE_ID	 (MEXTI_LINE22)
+
+#define MASKING_FOUR_BITS			 (0b1111)
+
+#endif
